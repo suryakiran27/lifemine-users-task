@@ -6,6 +6,7 @@ import axios from "axios";
 import { toast } from "react-toastify";
 import { useEffect, useState } from "react";
 import Loader from "../components/loader";
+import { CiSquareRemove } from "react-icons/ci";
 
 interface UserFormValues {
     name: string;
@@ -202,9 +203,7 @@ export const UserForm = () => {
                                                                 placeholder="Enter skill"
                                                                 className="border px-2 py-1 rounded w-full"
                                                             />
-                                                            <button type="button" onClick={() => remove(index)} className="text-red-600">
-                                                                ✕
-                                                            </button>
+                                                            <CiSquareRemove size={35} onClick={() => remove(index)} className="cursor-pointer" />
                                                         </div>
                                                     ))}
                                                     <button
@@ -231,9 +230,7 @@ export const UserForm = () => {
                                                                 type="datetime-local"
                                                                 className="border px-2 py-1 rounded w-full"
                                                             />
-                                                            <button type="button" onClick={() => remove(index)} className="text-red-600">
-                                                                ✕
-                                                            </button>
+                                                            <CiSquareRemove size={35} onClick={() => remove(index)} className="cursor-pointer" />
                                                         </div>
                                                     ))}
                                                     <button
